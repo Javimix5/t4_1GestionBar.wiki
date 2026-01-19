@@ -1,4 +1,4 @@
-# Manual de Usuario — Bar Vader
+# :paperclip:Manual de Usuario — Bar Vader
 
 ---
 <p align="center"><img width="399" height="549" alt="Captura de pantalla 2026-01-19 183447" src="https://github.com/user-attachments/assets/6f84fba7-dff8-486d-b765-b36b42892c95" /></p>
@@ -6,11 +6,11 @@
 <p align="center">- Versión: 1.0</p>
 <p align="center">- Fecha: 19 de enero de 2026</p>
 <p align="center">- Desarrollado por: Javier González Prados</p>
-<p align="center">- Contacto (email): javinano@gmail.com </p>
+<p align="center">- Contacto :email:: javinano@gmail.com </p>
 
 ---
 
-## Índice
+## :clipboard:Índice
 
 - [Explicación de la aplicación](#explicación-de-la-aplicación)
   - [Seleccionar y añadir productos](#seleccionar-y-añadir-productos)
@@ -23,7 +23,7 @@
 
 ---
 
-## Explicación de la aplicación
+## :speech_balloon:Explicación de la aplicación
 
 Bar Vader es una aplicación para gestionar pedidos en un bar/mesa desde un dispositivo móvil o tableta. Permite seleccionar productos, ajustar cantidades, ver el resumen y guardar el pedido asociado a una mesa.
 
@@ -41,26 +41,26 @@ A continuación se describen las acciones más importantes.
 - Si la cantidad baja a 0 el producto se elimina de la lista y se muestra un SnackBar indicando la eliminación.
 - Los cambios actualizan el total provisional en la parte inferior.
 
-### Ver resumen y total provisional
+### :heavy_dollar_sign:Ver resumen y total provisional
 
 - El total provisional se muestra siempre en la parte inferior con formato numérico.
 - Puedes pulsar "Ver Resumen" para ver un detalle del pedido antes de guardar.
 
-### Guardar pedido y validaciones
+### :floppy_disk:Guardar pedido y validaciones
 
 - Para guardar un pedido debes indicar un identificador de mesa (campo "Mesa / Identificador") y añadir al menos un producto.
 - El campo de mesa tiene validaciones: no puede estar vacío y debe tener al menos 2 caracteres.
 - Si intentas guardar sin completar los campos obligatorios, la app mostrará mensajes de validación (debajo del campo) y un SnackBar explicando el error.
 - Cuando el pedido se guarda correctamente verás un SnackBar de confirmación y, tras una breve espera, la pantalla vuelve a la anterior transmitiendo el pedido generado.
 
-### Cerrar mesa
+### :lock:Cerrar mesa
 
 - Si estás editando un pedido existente aparece la opción "Cerrar mesa".
 - Al seleccionar "Cerrar mesa" se pide confirmación. Confirmar elimina el pedido asociado a la mesa y notifica la acción a la pantalla anterior.
 
 ---
 
-## Preguntas frecuentes (FAQ)
+## :question:Preguntas frecuentes (FAQ)
 
 **Q**: ¿Qué hago si quiero cambiar la mesa de un pedido ya creado?
 
@@ -80,11 +80,11 @@ A: Esta versión no valida stock automáticamente; recuerda ajustar cantidades m
 
 ---
 
-## Contacto y soporte
+## :telephone:Contacto y soporte
 
 - Para soporte técnico y errores, abre un issue en el repositorio de GitHub del proyecto o contacta por email a: 
 
-javinano@gmail.com
+:e-mail:javinano@gmail.com
 
 - Incluye en tu mensaje: descripción del problema, pasos para reproducirlo y, si es posible, capturas de pantalla.
 
