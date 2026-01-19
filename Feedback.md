@@ -63,3 +63,5 @@ Apreciamos el tiempo que dedicas a ayudarnos a mejorar esta aplicación.  Cada c
 [Fernando Parga Fernández](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/issues)
 
 [Alejandro Azpeitia Blanco](https://github.com/Aldair-GL/BarApp/issues)
+
+[Ana Belén García Añón](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/issues)
