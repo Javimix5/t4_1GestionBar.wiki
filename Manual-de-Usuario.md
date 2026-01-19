@@ -1,20 +1,17 @@
 # Manual de Usuario — Bar Vader
 
 ---
+<p align="center"><img width="399" height="549" alt="Captura de pantalla 2026-01-19 183447" src="https://github.com/user-attachments/assets/6f84fba7-dff8-486d-b765-b36b42892c95" /></p>
 
-[center]<img width="399" height="549" alt="Captura de pantalla 2026-01-19 183447" src="https://github.com/user-attachments/assets/6f84fba7-dff8-486d-b765-b36b42892c95" />[/center]
-
-- Versión: 1.0
-- Fecha: 19 de enero de 2026
-- Desarrollado por: Javier González Prados
-- Contacto (email): javinano@gmail.com
+<p align="center">- Versión: 1.0</p>
+<p align="center">- Fecha: 19 de enero de 2026</p>
+<p align="center">- Desarrollado por: Javier González Prados</p>
+<p align="center">- Contacto (email): javinano@gmail.com </p>
 
 ---
 
-Índice
+## Índice
 
-- [Portada](#portada)
-- [Índice](#índice)
 - [Explicación de la aplicación](#explicación-de-la-aplicación)
   - [Seleccionar y añadir productos](#seleccionar-y-añadir-productos)
   - [Ajustar cantidades](#ajustar-cantidades)
@@ -65,19 +62,19 @@ A continuación se describen las acciones más importantes.
 
 ## Preguntas frecuentes (FAQ)
 
-Q: ¿Qué hago si quiero cambiar la mesa de un pedido ya creado?
+**Q**: ¿Qué hago si quiero cambiar la mesa de un pedido ya creado?
 
 A: Abre el pedido en la pantalla de edición, modifica el campo "Mesa / Identificador" y guarda. El identificador se actualiza en el pedido.
 
-Q: ¿Puedo deshacer una eliminación de producto?
+**Q**: ¿Puedo deshacer una eliminación de producto?
 
 A: No, esta versión no incluye la opción "Deshacer" en los SnackBars. Si borraste un producto, vuelve a añadirlo desde "Añadir Productos".
 
-Q: ¿Qué pasa si cierro la app sin guardar?
+**Q**: ¿Qué pasa si cierro la app sin guardar?
 
 A: Los cambios no guardados en el pedido se pierden. Guarda siempre antes de salir si quieres conservar el pedido.
 
-Q: ¿Se comprueba el stock de productos?
+**Q**: ¿Se comprueba el stock de productos?
 
 A: Esta versión no valida stock automáticamente; recuerda ajustar cantidades manualmente.
 
