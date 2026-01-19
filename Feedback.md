@@ -58,3 +58,8 @@ Apreciamos el tiempo que dedicas a ayudarnos a mejorar esta aplicación.  Cada c
 ---
 
 **Nota:** Por favor revisa los [issues existentes](https://github.com/Javimix5/t4_1GestionBar/issues) antes de crear uno nuevo para evitar duplicados. 
+
+## :see_no_evil::hear_no_evil::speak_no_evil: Feedback a otros compañeros
+[Fernando Parga Fernández](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/issues)
+
+[Alejandro Azpeitia Blanco](https://github.com/Aldair-GL/BarApp/issues)
