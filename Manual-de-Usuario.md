@@ -2,7 +2,7 @@
 
 ---
 
-<img width="399" height="549" alt="Captura de pantalla 2026-01-19 183447" src="https://github.com/user-attachments/assets/6f84fba7-dff8-486d-b765-b36b42892c95" />
+[center]<img width="399" height="549" alt="Captura de pantalla 2026-01-19 183447" src="https://github.com/user-attachments/assets/6f84fba7-dff8-486d-b765-b36b42892c95" />[/center]
 
 - Versión: 1.0
 - Fecha: 19 de enero de 2026
