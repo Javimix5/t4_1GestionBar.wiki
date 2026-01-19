@@ -11,7 +11,7 @@
 
 <p align="center">Desarrollado por: Javier González Prados</p>
 
-<p align="center">Contacto: javinano@gmail.com</p>
+<p align="center">Contacto 📧 : javinano@gmail.com</p>
 
 ---
 
