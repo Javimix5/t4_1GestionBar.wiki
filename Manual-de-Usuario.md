@@ -4,15 +4,23 @@
 
 ## **Portada**
 
-**Bar Vader - Sistema de Gestión de Pedidos**
+# 🍹 GestionBar - Sistema de Gestión de Pedidos
 
-<img width="399" height="549" alt="Captura de pantalla 2026-01-19 183447" src="https://github.com/user-attachments/assets/1c94aec7-2cc5-44d4-aa1d-910fd50d1757" />
+<p align="center">
+  <img width="399" height="549" alt="Captura de pantalla de GestionBar" src="https://github.com/user-attachments/assets/cea860ec-3d8e-4b8e-8c53-22859110eb50" />
+</p>
 
-| **Versión** | 1.0 |
-|-------------|-----|
-| **Fecha** | 19 de enero de 2026 |
-| **Desarrollado por** | Javier González Prados |
-| **Contacto (email)** | javinano@gmail.com |
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Version-1.0.0-green?style=for-the-badge" alt="Version">
+</p>
+
+<p align="center">Desarrollado por Javier González Prados</p>
+<p align="center">:email: javinano@gmail.com</p>
+<p align="center">Fecha de desarrollo 19 de Enero de 2026
+</p>
+
 
 ---
 
