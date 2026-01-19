@@ -1,1 +1,5 @@
-Welcome to the t4_1GestionBar wiki!
+**¡Gracias por usar Bar Vader!**
+
+_"Únete al Lado Oscuro.....tenemos Happy Hour"_ 🍺
+
+---
