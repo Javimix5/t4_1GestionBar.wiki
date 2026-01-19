@@ -20,7 +20,7 @@
 
 ## **Índice**
 
-1. [Portada](#portada) ................................................ ....  1
+1. [Portada](#portada) .....................................................  1
 2. [Índice](#índice) ........................................................ 2
 3. [Explicación de la aplicación](#explicación-de-la-aplicación) .............  3
    - 3.1. [Descripción general](#descripción-general)
