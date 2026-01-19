@@ -2,7 +2,7 @@
 
 ***
 
-## Esperamos poder ayudarte y...
+## Esperamos poder ayudarte
 
 
-## Que la fuerza te acompañe 🍻
+## Unete al Lado Oscuro...tenemos Happy Hour 🍻
