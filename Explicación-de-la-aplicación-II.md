@@ -86,4 +86,6 @@ Existen **dos formas** de cerrar una mesa:
 
 ---
 
-[Página anterior](https://github.com/Javimix5/t4_1GestionBar/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n-I)
+📄 [Página anterior](https://github.com/Javimix5/t4_1GestionBar/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n-I)
+
+🗂️ [Volver al Índice](https://github.com/Javimix5/t4_1GestionBar/wiki/Indice)
