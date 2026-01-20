@@ -56,3 +56,4 @@ El soporte se proporciona de forma no comercial con los siguientes tiempos estim
 - **Mejoras y sugerencias**: Se evalúan mensualmente
 
 ---
+🗂️ [Volver al Índice](https://github.com/Javimix5/t4_1GestionBar/wiki/Indice)
