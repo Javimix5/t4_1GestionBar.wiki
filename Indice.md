@@ -1,6 +1,6 @@
 1. [Inicio](https://github.com/Javimix5/t4_1GestionBar/wiki)
 2. [Índice](https://github.com/Javimix5/t4_1GestionBar/wiki/Indice)
-3. [Explicación de la aplicación](#explicación-de-la-aplicación)
+3. [Explicación de la aplicación](https://github.com/Javimix5/t4_1GestionBar/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n-I)
    - 3.1. [Descripción general](https://github.com/Javimix5/t4_1GestionBar/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n-I#descripci%C3%B3n-general)
    - 3.2. [Pantalla principal:  Lista de pedidos](https://github.com/Javimix5/t4_1GestionBar/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n-I#pantalla-principal-lista-de-pedidos)
    - 3.3. [Crear un nuevo pedido](https://github.com/Javimix5/t4_1GestionBar/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n-I#crear-un-nuevo-pedido)
