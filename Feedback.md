@@ -65,3 +65,8 @@ Apreciamos el tiempo que dedicas a ayudarnos a mejorar esta aplicación.  Cada c
 [Alejandro Azpeitia Blanco](https://github.com/Aldair-GL/BarApp/issues)
 
 [Ana Belén García Añón](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/issues)
+
+
+***
+
+🗂️ [Volver al Índice](https://github.com/Javimix5/t4_1GestionBar/wiki/Indice)
