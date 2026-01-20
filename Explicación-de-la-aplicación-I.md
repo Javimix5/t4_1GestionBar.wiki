@@ -82,4 +82,4 @@ Cada producto en la lista del pedido incluye controles para ajustar su cantidad:
 ---
 🗂️ [Volver al Índice](https://github.com/Javimix5/t4_1GestionBar/wiki/Indice)
 
-📄 [Siguinte página](https://github.com/Javimix5/t4_1GestionBar/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n-II)
+📄 [Siguiente página](https://github.com/Javimix5/t4_1GestionBar/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n-II)
