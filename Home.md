@@ -3,9 +3,7 @@
 _"Únete al Lado Oscuro.....tenemos Happy Hour"_ 🍺
 
 ---
-<p align="center">
-Información del proyecto
-</p>
+<p align="center"> 📖  Información del proyecto</p>
 
 ***
 <p align="center">
@@ -14,8 +12,8 @@ Información del proyecto
   <img src="https://img.shields.io/badge/Version-1.0.0-green?style=for-the-badge" alt="Version">
 </p>
 
-<p align="center">Desarrollado por Javier González Prados</p>
-<p align="center">:email: javinano@gmail.com</p>
-<p align="center">Fecha de desarrollo 19 de Enero de 2026</p>
-<p align="center">Asignatura: Desarrollo de Intefraces</p>
-<p align="center">Ciclo: Desarrollo de Aplicaciones Multiplataforma (UDAM2)</p>
+<p align="center"> ✍️  Desarrollado por Javier González Prados</p>
+<p align="center"> 📧  javinano@gmail.com</p>
+<p align="center"> 📆  Fecha de desarrollo: 19 de Enero de 2026</p>
+<p align="center"> 🎨  Asignatura: Desarrollo de Intefraces</p>
+<p align="center"> 🏫  Ciclo: Desarrollo de Aplicaciones Multiplataforma (UDAM2)</p>
