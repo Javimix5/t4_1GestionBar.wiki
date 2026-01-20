@@ -85,3 +85,5 @@ Existen **dos formas** de cerrar una mesa:
 **⚠️ Importante**:  Cerrar una mesa elimina el pedido permanentemente y no se puede deshacer.
 
 ---
+
+[Página anterior](https://github.com/Javimix5/t4_1GestionBar/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n-I)
