@@ -80,3 +80,5 @@ Cada producto en la lista del pedido incluye controles para ajustar su cantidad:
 - El **total provisional** se actualiza automáticamente tras cada cambio.
 
 ---
+
+[Sigueinte página](https://github.com/Javimix5/t4_1GestionBar/wiki/Explicaci%C3%B3n-de-la-aplicaci%C3%B3n-II)
