@@ -169,3 +169,7 @@ Notas:
 - Mantén las claves (keystore, certificados) fuera del repo; usa secretos en el servicio CI.
 - Documenta los números de versión y notifica en la Wiki cuando cambies los pasos de despliegue.
 
+
+***
+
+🗂️ [Volver al Índice](https://github.com/Javimix5/t4_1GestionBar/wiki/Indice)
