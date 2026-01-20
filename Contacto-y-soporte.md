@@ -47,7 +47,7 @@ Si tienes ideas para mejorar la aplicación, envíalas a:
 
 ---
 
-### **Horario de atención**
+### **🕐 Horario de atención**
 
 El soporte se proporciona de forma no comercial con los siguientes tiempos estimados de respuesta:
 
