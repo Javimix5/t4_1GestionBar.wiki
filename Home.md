@@ -1,8 +1,3 @@
-**¡Gracias por usar Bar Vader!**
-
-_"Únete al Lado Oscuro.....tenemos Happy Hour"_ 🍺
-
----
 <p align="center"> 📖  Información del proyecto</p>
 <p align="center">Aplicación para la Gestión de un Bar.</p>
 <p align="center">Tarea del tema 4 relacionada con la Navegación en una aplicación Flutter.</p>
@@ -19,3 +14,11 @@ _"Únete al Lado Oscuro.....tenemos Happy Hour"_ 🍺
 <p align="center"> 📆  Fecha de desarrollo: 19 de Enero de 2026</p>
 <p align="center"> 🎨  Asignatura: Desarrollo de Intefraces</p>
 <p align="center"> 🏫  Ciclo: Desarrollo de Aplicaciones Multiplataforma (UDAM2)</p>
+
+***
+
+**¡Gracias por usar Bar Vader!**
+
+_"Únete al Lado Oscuro.....tenemos Happy Hour"_ 🍺
+
+
