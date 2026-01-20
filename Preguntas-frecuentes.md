@@ -43,4 +43,7 @@
 ### **P: ¿Los pedidos se guardan en una base de datos?**
 **R:** En la versión actual, los pedidos se almacenan localmente en la memoria de la aplicación. Al cerrar completamente la app, los datos se pierden.  Para persistencia, se requiere integración con una base de datos (próxima versión).
 
----
+
+***
+
+🗂️ [Volver al Índice](https://github.com/Javimix5/t4_1GestionBar/wiki/Indice)
