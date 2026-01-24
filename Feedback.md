@@ -60,7 +60,7 @@ Apreciamos el tiempo que dedicas a ayudarnos a mejorar esta aplicación.  Cada c
 **Nota:** Por favor revisa los [issues existentes](https://github.com/Javimix5/t4_1GestionBar/issues) antes de crear uno nuevo para evitar duplicados. 
 
 ## :see_no_evil::hear_no_evil::speak_no_evil: Feedback a otros compañeros
-[Fernando Parga Fernández](https://github.com/javimix5/t4_1gestionbar/blob/main/feedback_Fernando_Parga_Fernadez.md)
+[Fernando Parga Fernández](https://github.com/Javimix5/t4_1GestionBar/blob/main/feedback_Fernando_Parga_Fernandez.md)
 
 [Alejandro Azpeitia Blanco](https://github.com/javimix5/t4_1gestionbar/blob/main/feedback_Alejandro_Azpeitia_Blanco.md)
 
