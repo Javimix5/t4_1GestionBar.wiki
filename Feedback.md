@@ -64,7 +64,7 @@ Apreciamos el tiempo que dedicas a ayudarnos a mejorar esta aplicación.  Cada c
 
 [Alejandro Azpeitia Blanco](https://github.com/Aldair-GL/BarApp/issues)
 
-[Ana Belén García Añón](https://github.com/Anabgar3105/LaPosadaDeLosMuertos/issues)
+[Ana Belén García Añón](https://github.com/Javimix5/t4_1GestionBar/blob/main/feedback%20_Ana_Belen_Garcia_Anon.md)
 
 
 ***
